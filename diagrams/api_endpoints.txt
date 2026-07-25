@@ -1,0 +1,275 @@
+================================================================================
+API ENDPOINT MAP
+================================================================================
+
+
+┌─ Authentication
+│
+│  📝 POST   /register
+│  📝 POST   /login
+│  📖 GET    /me
+│  📖 GET    /profile
+│  ✏️ PUT    /profile
+│  ✏️ PUT    /change-password
+│  📝 POST   /refresh
+│  📖 GET    /companies
+│  📝 POST   /admin/login
+│  📝 POST   /owner/login
+│
+└────────────────────────────────────────
+
+┌─ Dispatch Operations
+│
+│  📝 POST   /create-job
+│  📖 GET    /job/:jobId
+│  📝 POST   /offer/:offerId/accept
+│  ✏️ PUT    /job/:jobId/status
+│  📖 GET    /company/:companyId/jobs
+│  📝 POST   /test/create-sample-job
+│  📝 POST   /assign-job
+│  📝 POST   /test-socket
+│  📝 POST   /test-job-assignment
+│  📖 GET    /socket-test
+│  📝 POST   /detect
+│  📖 GET    /:zoneId/tariffs
+│  📖 GET    /:zoneId/tariff/active
+│  📝 POST   /calculate-fare
+│  📝 POST   /estimate-fare
+│  📖 GET    /map-settings
+│  📖 GET    /drivers
+│  📖 GET    /dispatch/drivers
+│  📖 GET    /jobs
+│  📖 GET    /dispatch/jobs
+│  📖 GET    /jobs/counters
+│  📖 GET    /zones
+│  📖 GET    /tariffs
+│  📖 GET    /vehicle-types
+│  📖 GET    /jobs
+│  📖 GET    /config
+│  📝 POST   /intent
+│
+└────────────────────────────────────────
+
+┌─ Owner Management
+│
+│  📖 GET    /
+│  📖 GET    /:id
+│  📝 POST   /
+│  ✏️ PUT    /:id
+│  🔧 PATCH  /:id/status
+│  🗑️ DELETE /:id
+│  📖 GET    /
+│  ✏️ PUT    /
+│  📝 POST   /logo
+│  🗑️ DELETE /logo
+│  📖 GET    /operational
+│  ✏️ PUT    /operational
+│  📖 GET    /notifications
+│  ✏️ PUT    /notifications
+│  📖 GET    /
+│  📖 GET    /:zoneId
+│  📝 POST   /
+│  ✏️ PUT    /:zoneId
+│  🗑️ DELETE /:zoneId
+│  📖 GET    /:zoneId/tariffs
+│  📝 POST   /:zoneId/tariffs
+│  🗑️ DELETE /:zoneId/tariffs/:tariffId
+│  ✏️ PUT    /:zoneId/tariffs/:tariffId/default
+│  📖 GET    /ride-performance
+│  📖 GET    /earnings
+│  📖 GET    /cancellations
+│  📖 GET    /driver-performance
+│  📖 GET    /fleet-utilization
+│  📖 GET    /financial-summary
+│  📖 GET    /company
+│  ✏️ PUT    /company
+│  📖 GET    /analytics/kpis
+│  📖 GET    /analytics/dashboard
+│  📖 GET    /
+│  ✏️ PUT    /
+│  ✏️ PUT    /provider
+│  📝 POST   /test-api-key
+│  📖 GET    /api-key
+│  🗑️ DELETE /api-key
+│  📖 GET    /
+│  📖 GET    /:tariffId
+│  📝 POST   /
+│  ✏️ PUT    /:tariffId
+│  🗑️ DELETE /:tariffId
+│  📝 POST   /:tariffId/toggle
+│  📖 GET    /
+│  📖 GET    /types
+│  📝 POST   /
+│  🗑️ DELETE /:id
+│  📖 GET    /:zoneId/tariffs
+│  📝 POST   /:zoneId/tariffs
+│  🗑️ DELETE /:zoneId/tariffs/:tariffId
+│  ✏️ PUT    /:zoneId/tariffs/:tariffId/default
+│  ✏️ PUT    /:zoneId/tariffs/reorder
+│  ✏️ PUT    /:zoneId/tariffs/:tariffId/schedule
+│  📖 GET    /
+│  📝 POST   /
+│  ✏️ PUT    /:id
+│  🗑️ DELETE /:id
+│  📖 GET    /:id/tariffs
+│  📝 POST   /:id/tariffs
+│  🗑️ DELETE /:id/tariffs/:tariffId
+│  ✏️ PUT    /:id/tariffs/:tariffId/default
+│  📖 GET    /
+│  📖 GET    /:id
+│  📖 GET    /stripe
+│  ✏️ PUT    /stripe
+│  🗑️ DELETE /stripe
+│  📖 GET    /
+│  📝 POST   /
+│  📝 POST   /bulk
+│  ✏️ PUT    /:id
+│  🗑️ DELETE /:id
+│  📖 GET    /:vehicleId/zones
+│  📝 POST   /:vehicleId/zones
+│  🗑️ DELETE /:vehicleId/zones/:zoneId
+│  ✏️ PUT    /:vehicleId/zones/:zoneId/permissions
+│  📝 POST   /:vehicleId/zones/bulk
+│  📖 GET    /:vehicleId/zones/available
+│  📖 GET    /
+│  📖 GET    /:id
+│  📝 POST   /
+│  ✏️ PUT    /:id
+│  🔧 PATCH  /:id/status
+│  🗑️ DELETE /:id
+│  📖 GET    /:id/stats
+│  📖 GET    /invoices
+│  📖 GET    /payouts
+│  📖 GET    /stats
+│  📖 GET    /reports
+│  📝 POST   /request-payout
+│  📖 GET    /subscription
+│  📖 GET    /
+│  📖 GET    /:id
+│  📝 POST   /
+│  ✏️ PUT    /:id
+│  🗑️ DELETE /:id
+│  📝 POST   /:id/toggle
+│
+└────────────────────────────────────────
+
+┌─ Admin Operations
+│
+│  📖 GET    /overview
+│  📖 GET    /
+│  📖 GET    /:id
+│  📝 POST   /settle/:companyId
+│  📖 GET    /settlements/history
+│  📖 GET    /settings/global
+│  📖 GET    /settings/global/stripe
+│  ✏️ PUT    /settings/global/stripe
+│  🗑️ DELETE /settings/global/stripe
+│  📖 GET    /
+│  📝 POST   /
+│  ✏️ PUT    /:id
+│  🔧 PATCH  /:id/status
+│  🗑️ DELETE /:id
+│  📖 GET    /:id/subscribers
+│  📖 GET    /stats/overview
+│  📖 GET    /
+│  📖 GET    /:id
+│  📝 POST   /
+│  ✏️ PUT    /:id
+│  🔧 PATCH  /:id/toggle-status
+│  🔧 PATCH  /:id/verify
+│  🗑️ DELETE /:id
+│  📝 POST   /:id/reactivate
+│  📖 GET    /analytics/overview
+│  📖 GET    /
+│  ✏️ PUT    /
+│  📖 GET    /companies
+│  ✏️ PUT    /companies/:id
+│  📖 GET    /pricing
+│  ✏️ PUT    /pricing
+│  📖 GET    /system/info
+│  📖 GET    /audit-logs
+│  📖 GET    /
+│  📖 GET    /:id
+│  📖 GET    /analytics
+│  📖 GET    /live
+│  📖 GET    /stats
+│  📖 GET    /activities
+│  📖 GET    /revenue
+│  📖 GET    /companies
+│  📖 GET    /stats
+│  📖 GET    /companies/:id/details
+│  📝 POST   /companies/:id/invoice
+│  📝 POST   /companies/:id/reminder
+│  🔧 PATCH  /companies/:id/suspend
+│  🔧 PATCH  /companies/:id/reactivate
+│  ✏️ PUT    /companies/:id/subscription
+│  📖 GET    /companies/:id/payments
+│  📝 POST   /companies/:id/manual-payment
+│  📖 GET    /overview
+│  📖 GET    /pending
+│  📖 GET    /:companyId
+│  📝 POST   /:companyId/clear
+│  📝 POST   /:companyId/block
+│  📝 POST   /:companyId/unblock
+│  📝 POST   /bulk-clear
+│  📝 POST   /bulk-block
+│  📖 GET    /settlements/all
+│  📖 GET    /config
+│  ✏️ PUT    /config
+│  📖 GET    /analysis
+│  📝 POST   /analysis/reset
+│  📖 GET    /logs
+│  📖 GET    /logs/:filename
+│  📝 POST   /apply-recommendations
+│
+└────────────────────────────────────────
+
+┌─ Mobile - Driver
+│
+│  ✏️ PUT    /preferences
+│  📖 GET    /preferences
+│  📖 GET    /jobs/nearby
+│  📝 POST   /jobs/:jobId/queue
+│  🗑️ DELETE /jobs/:jobId/queue
+│  📖 GET    /jobs/queued
+│  📝 POST   /jobs/:jobId/claim
+│  📖 GET    io
+│  📖 GET    io
+│
+└────────────────────────────────────────
+
+┌─ Mobile - Passenger
+│
+│
+└────────────────────────────────────────
+
+┌─ Payments
+│
+│  📖 GET    /overview
+│  📖 GET    /
+│  📖 GET    /:id
+│  📝 POST   /settle/:companyId
+│  📖 GET    /settlements/history
+│  📖 GET    /settings/global
+│  📖 GET    /settings/global/stripe
+│  ✏️ PUT    /settings/global/stripe
+│  🗑️ DELETE /settings/global/stripe
+│  📝 POST   /create-intent
+│  📝 POST   /record
+│  📖 GET    /history
+│  📖 GET    /config
+│  📝 POST   /intent
+│  📖 GET    /stripe
+│  ✏️ PUT    /stripe
+│  🗑️ DELETE /stripe
+│  📖 GET    /overview
+│  📖 GET    /pending
+│  📖 GET    /:companyId
+│  📝 POST   /:companyId/clear
+│  📝 POST   /:companyId/block
+│  📝 POST   /:companyId/unblock
+│  📝 POST   /bulk-clear
+│  📝 POST   /bulk-block
+│  📖 GET    /settlements/all
+│
+└────────────────────────────────────────

@@ -1,0 +1,72 @@
+DATABASE SCHEMA
+========================================
+
+Total Models: 64
+Total Enums: 47
+Relations: 145
+
+Models:
+  • alarms
+  • assignments
+  • billing_records
+  • companies
+  • company_configurations
+  • company_documents
+  • company_drivers
+  • company_payments
+  • company_settings
+  • company_tariffs
+  • company_vehicles
+  • company_zones
+  • company_services
+  • service_pricing_profiles
+  • service_pricing_rules
+  • countries
+  • currencies
+  • delivery_orders
+  • document_types
+  • documents
+  • driver_earnings
+  • driver_earnings_summaries
+  • driver_preferences
+  • driver_status_history
+  • fare_types
+  • global_configurations
+  • invoices
+  • Job
+  • job_stops
+  • job_stop_items
+  • job_stop_proofs
+  • courier_routes
+  • job_events
+  • LocationUpdate
+  • job_meter_snapshots
+  • merchants
+  • merchant_users
+  • menu_categories
+  • menu_items
+  • merchant_zones
+  • merchant_operating_exceptions
+  • messages
+  • notifications
+  • offers
+  • payments
+  • payouts
+  • pricing_templates
+  • ratings
+  • restaurants
+  • ride_offers
+  • rides
+  • service_cities
+  • settlements
+  • Shift
+  • subscription_plans
+  • support_tickets
+  • tariffs
+  • User
+  • vehicle_types
+  • vehicle_zones
+  • vehicles
+  • wallet_transactions
+  • zone_tariffs
+  • zones

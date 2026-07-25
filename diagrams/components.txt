@@ -1,0 +1,43 @@
+
+╔════════════════════════════════════════════════════════════════════════════════╗
+║                           COMPONENT RELATIONSHIPS                               ║
+╠════════════════════════════════════════════════════════════════════════════════╣
+║                                                                                 ║
+║   BACKEND SERVICES                          FRONTEND APPS                       ║
+║   ┌────────────────────────┐                ┌────────────────────────┐         ║
+║   │ • TrackingService      │◄───────────────│ Dispatch Panel         │         ║
+║   │ • AutoDispatchService  │                │  - Real-time Map       │         ║
+║   │ • QueueManagement      │                │  - Job Management      │         ║
+║   │ • EarningsService      │                │  - Driver Tracking     │         ║
+║   │ • ZoneService          │                └────────────────────────┘         ║
+║   │ • PricingService       │                                                   ║
+║   │ • PaymentService       │                ┌────────────────────────┐         ║
+║   └────────────────────────┘◄───────────────│ Owner Panel            │         ║
+║              │                              │  - Fleet Management    │         ║
+║              │                              │  - Driver Management   │         ║
+║              ▼                              │  - Tariff Config       │         ║
+║   ┌────────────────────────┐                └────────────────────────┘         ║
+║   │ API ROUTES             │                                                   ║
+║   │ • /api/auth            │                ┌────────────────────────┐         ║
+║   │ • /api/dispatch        │◄───────────────│ Super Admin            │         ║
+║   │ • /api/mobile/driver   │                │  - Platform Config     │         ║
+║   │ • /api/owner           │                │  - Company Management  │         ║
+║   │ • /api/admin           │                └────────────────────────┘         ║
+║   │ • /api/payments        │                                                   ║
+║   └────────────────────────┘                MOBILE APPS                        ║
+║              │                              ┌────────────────────────┐         ║
+║              ▼                              │ Driver App             │         ║
+║   ┌────────────────────────┐                │  - Job Accept/Reject   │         ║
+║   │ SOCKET.IO EVENTS       │◄───────────────│  - GPS Tracking        │         ║
+║   │ • driver:connect       │                │  - Shift Management    │         ║
+║   │ • job:offer            │                │  - Payment Collection  │         ║
+║   │ • location:update      │                └────────────────────────┘         ║
+║   │ • status:change        │                                                   ║
+║   └────────────────────────┘                ┌────────────────────────┐         ║
+║                                             │ Passenger App          │         ║
+║                                             │  - Ride Booking        │         ║
+║                                             │  - Driver Tracking     │         ║
+║                                             │  - Payments            │         ║
+║                                             └────────────────────────┘         ║
+║                                                                                 ║
+╚════════════════════════════════════════════════════════════════════════════════╝
